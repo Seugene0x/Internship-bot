@@ -1,0 +1,46 @@
+{
+  "grad_year": 2029,
+
+  "companies": {
+    "greenhouse": ["cloudflare", "datadog"],
+    "lever": ["palantir"],
+    "ashby": []
+  },
+
+  "use_simplify": true,
+  "simplify_terms": ["Summer 2027"],
+
+  "discord_webhook": "",
+
+  "state_codes": ["MA", "DC", "CT", "RI"],
+  "place_names": [
+    "Massachusetts", "Connecticut", "Rhode Island", "District of Columbia",
+    "Washington, D.C.", "Washington D.C.",
+    "Boston", "Cambridge", "Somerville", "Waltham", "Providence",
+    "Hartford", "New Haven", "Stamford"
+  ],
+  "keep_unknown_location": false,
+
+  "intern_keywords": ["intern", "internship", "co-op", "coop"],
+
+  "security_keywords": [
+    "security", "cybersecurity", "cyber", "infosec", "information security",
+    "soc", "grc", "risk assurance", "it audit", "it risk", "penetration",
+    "pentest", "threat", "vulnerability", "incident response", "detection",
+    "identity", "iam", "red team", "blue team", "appsec", "forensics"
+  ],
+
+  "exclude_title_keywords": ["phd", "mba", "master's", "masters", "graduate intern"],
+
+  "underclass_phrases": [
+    "sophomore", "freshman", "freshmen", "first-year", "first year",
+    "second-year", "second year", "underclass", "all class years",
+    "any class year", "all years"
+  ],
+
+  "exclude_phrases": [
+    "rising senior", "juniors and seniors", "junior or senior",
+    "junior and senior", "currently a junior", "final year of",
+    "graduating senior", "pursuing a master", "phd candidate"
+  ]
+}

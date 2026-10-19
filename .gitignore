@@ -1,0 +1,7 @@
+.venv/
+__pycache__/
+.DS_Store
+seen.json
+matches.csv
+bot.log
+config.json
