@@ -2,13 +2,50 @@
   "grad_year": 2029,
 
   "companies": {
-    "greenhouse": ["cloudflare", "datadog"],
-    "lever": ["palantir"],
-    "ashby": []
+    "greenhouse": [
+      "abnormalsecurity", "apiiro", "axonius", "beyondtrust", "bishopfox", "bitwarden",
+      "blackduck", "bugcrowd", "censys", "chainguard", "cloudflare", "coalition", "cribl",
+      "cymulate", "datadog", "dragos", "elastic", "endorlabs", "expel", "fastly", "fireblocks",
+      "guidepointsecurity", "halcyon", "hiddenlayer", "huntress", "island", "keepersecurity",
+      "netskope", "okta", "orcasecurity", "pingidentity", "praetorian", "recordedfuture",
+      "safebreach", "saltsecurity", "securityscorecard", "sentinellabs", "shift5", "simplisafe",
+      "specterops", "sumologic", "synack", "tailscale", "tanium", "tines", "torq",
+      "twosixtechnologies", "veracode", "verkada", "wizinc", "yubico", "zscaler",
+
+      "andurilindustries", "appian", "axon", "blacksky", "hawkeye360", "spire", "vannevarlabs",
+
+      "aqr", "bridgewater89", "cargurus", "formlabs", "ginkgobioworks", "hubspotjobs", "klaviyo",
+      "lightmatter", "locusrobotics", "markforged", "motional", "nasuni", "pathai", "point72",
+      "salsify", "starburst", "toast", "tripadvisor",
+
+      "affirm", "airbnb", "brex", "chime", "coinbase", "databricks", "discord", "doordashusa",
+      "dropbox", "duolingo", "epicgames", "figma", "gusto", "lyft", "mongodb", "mozilla",
+      "pinterest", "reddit", "riotgames", "robinhood", "roblox", "samsara", "scaleai", "sofi",
+      "stripe", "twilio", "vercel", "wikimedia"
+    ],
+    "lever": [
+      "anchorage", "coalfire", "fiscalnote", "jumpcloud", "palantir", "secureframe", "shieldai",
+      "sonatype", "sophos", "spotify", "sysdig"
+    ],
+    "ashby": [
+      "1password", "cyberhaven", "delinea", "drata", "goteleport", "hackerone", "horizon3ai",
+      "illumio", "materialsecurity", "oligo", "opal", "semgrep", "sentra", "snyk", "socket",
+      "vanta",
+
+      "kayak", "whoop", "wistia",
+
+      "cohere", "notion", "perplexity", "plaid", "ramp", "replit", "sentry", "snowflake"
+    ]
   },
 
   "use_simplify": true,
-  "simplify_terms": ["Summer 2027"],
+  "simplify_terms": ["Winter 2027", "Spring 2027", "Summer 2027", "Fall 2027",
+                     "Winter 2028", "Spring 2028", "Summer 2028"],
+  "use_vanshb03": true,
+  "use_himalayas": true,
+
+  "usajobs_email": "",
+  "usajobs_api_key": "",
 
   "discord_webhook": "",
 
@@ -21,7 +58,7 @@
   ],
   "keep_unknown_location": false,
 
-  "intern_keywords": ["intern", "internship", "co-op", "coop"],
+  "intern_keywords": ["intern", "internship", "co-op", "coop", "student trainee"],
 
   "security_keywords": [
     "security", "cybersecurity", "cyber", "infosec", "information security",
@@ -30,7 +67,7 @@
     "identity", "iam", "red team", "blue team", "appsec", "forensics"
   ],
 
-  "exclude_title_keywords": ["phd", "mba", "master's", "masters", "graduate intern"],
+  "exclude_title_keywords": ["phd", "mba", "master's", "masters", "graduate intern", "skillbridge"],
 
   "underclass_phrases": [
     "sophomore", "freshman", "freshmen", "first-year", "first year",
